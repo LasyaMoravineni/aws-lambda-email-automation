@@ -1,0 +1,271 @@
+{
+  "abcx_demo": {
+    "accounts": {
+      "aws": [
+          { "account_name": "imidemo-staging", "account_id": "2478065XXXXX", "region": "us-east-1", "environment": "staging" },
+          { "account_name": "demo-prod-2", "account_id": "353589XXXXX", "region": "us-east-1", "environment": "preproduction" },
+          { "account_name": "demo-canada", "account_id": "1075802XXXXX", "region": "ca-central-1", "environment": "production" },
+          { "account_name": "demo-india", "account_id": "7348448XXXXX", "region": "ap-south-1", "environment": "production" },
+          { "account_name": "demo-london", "account_id": "3459600XXXXX", "region": "us-east-1", "environment": "production" },
+          { "account_name": "demo-prod-1", "account_id": "2200675XXXXXX", "region": "eu-west-1", "environment": "production" },
+          { "account_name": "demo-prod-2", "account_id": "353589XXXXX", "region": "us-west-2", "environment": "production" },
+          { "account_name": "demopaas-demo-singapore", "account_id": "7304740XXXXX", "region": "ap-southeast-1", "environment": "production" },
+          { "account_name": "imidemo-sydney", "account_id": "6561261XXXXXX", "region": "ap-southeast-2", "environment": "production" }
+      ],
+      "azure": [
+        { "account_name": "Microsoft Azure-Demo-Staging", "account_id": "712d32c6-XXXX-4538-XXXX-328XXXXX13f5", "region": "East US 2", "environment": "staging" },
+        { "account_name": "Microsoft Azure-Demo", "account_id": "95c729d0-XXXX-4e16-XXXX-4daXXXXX258a", "region": "East US 2", "environment": "production"  }
+
+      ],
+      "onprem": [
+        { "account_name": "Demo-Prod", "account_id": "HRC", "region": "Dubai", "environment": "production" },
+        { "account_name": "Demo-Prod", "account_id": "KCA", "region": "Abu Dhabi", "environment": "production" }
+      ]
+    },
+    "access_types": {
+      "cloud_consoles": {
+        "enabled": true,
+        "request_method": "jira",
+        "jira": { "enabled": true, "request_type": "Access Request" },
+        "email": { "enabled": true, "to": ["lmoravin@cisco.com"], "cc": ["ckukkapa@cisco.com", "punitku@cisco.com"] },
+        "notes": { "Instructions": "Cloud access", "UserManual": "" },
+        "user_group": "ADFS-L2support",
+        "console_links": [
+          { "account_name": "imidemo-staging", "account_id": "2478065XXXXX", "region": "us-east-1", "environment": "staging", "endpoint": "https://go2.demo.com/aws" },
+          { "account_name": "Microsoft Azure-Demo-Staging", "account_id": "712d32c6-XXXX-4538-XXXX-328XXXXX13f5", "region": "East US 2", "environment": "staging", "endpoint": "http://portal.azure.com/" },
+          { "account_name": "demo-prod-2", "account_id": "353589XXXXX", "region": "us-east-1", "environment": "preproduction", "endpoint": "https://go2.demo.com/aws" },
+          { "account_name": "demo-canada", "account_id": "1075802XXXXX", "region": "ca-central-1", "environment": "production", "endpoint": "https://go2.demo.com/aws" },
+          { "account_name": "demo-india", "account_id": "7348448XXXXX", "region": "ap-south-1", "environment": "production", "endpoint": "https://go2.demo.com/aws" },
+          { "account_name": "demo-london", "account_id": "3459600XXXXX", "region": "us-east-1", "environment": "production", "endpoint": "https://go2.demo.com/aws" },
+          { "account_name": "demo-prod-1", "account_id": "2200675XXXXXX", "region": "eu-west-1", "environment": "production", "endpoint": "https://go2.demo.com/aws" },
+          { "account_name": "demo-prod-2", "account_id": "353589XXXXX", "region": "us-west-2", "environment": "production", "endpoint": "https://go2.demo.com/aws" },
+          { "account_name": "demopaas-demo-singapore", "account_id": "7304740XXXXX", "region": "ap-southeast-1", "environment": "production", "endpoint": "https://go2.demo.com/aws" },
+          { "account_name": "imidemo-sydney", "account_id": "6561261XXXXXX", "region": "ap-southeast-2", "environment": "production", "endpoint": "https://go2.demo.com/aws" },
+          { "account_name": "Microsoft Azure-Demo", "account_id": "95c729d0-XXXX-4e16-XXXX-4daXXXXX258a", "region": "East US 2", "environment": "production", "endpoint": "http://portal.azure.com/" }
+        ]
+      },
+      "ssh": {
+        "enabled": true,
+        "request_method": "both",
+        "jira": { "enabled": true, "request_type": "SSH Access" },
+        "email": { "enabled": true, "to": ["lmoravin@cisco.com"], "cc": ["ckukkapa@cisco.com", "punitku@cisco.com"] },
+        "notes": { "Instructions": "SSH Access", "UserManual": "" },
+        "user_group": "UMP_Consoleuser",
+        "ssh_jumphosts": [
+          { "account_name": "Demo-Staging", "region": "HRC", "environment": "staging", "endpoint": "XX.XXX.170.155" },
+          { "account_name": "imidemo-staging", "region": "us-east-1", "environment": "staging", "endpoint": "XX.XXX.178.29" },
+          { "account_name": "Microsoft Azure-Demo-Staging", "region": "East US 2", "environment": "staging", "endpoint": "XX.XX.43.2" },
+          { "account_name": "demo-prod-2", "region": "us-east-1", "environment": "preproduction", "endpoint": "XX.XXX.117.206" },
+          { "account_name": "demo-canada", "region": "ca-central-1", "environment": "production", "endpoint": "XX.XX.95.151" },
+          { "account_name": "demo-india", "region": "ap-south-1", "environment": "production", "endpoint": "XX.XXX.71.180" },
+          { "account_name": "demo-london", "region": "us-east-1", "environment": "production", "endpoint": "X.X.88.254" },
+          { "account_name": "demo-prod-1", "region": "eu-west-1", "environment": "production", "endpoint": "XX.XXX.222.10" },
+          { "account_name": "demo-prod-2", "region": "us-west-2", "environment": "production", "endpoint": "XX.XXX.161.226" },
+          { "account_name": "demopaas-demo-singapore", "region": "ap-southeast-1", "environment": "production", "endpoint": "XX.XXX.173.18" },
+          { "account_name": "imidemo-sydney", "region": "ap-southeast-2", "environment": "production", "endpoint": "XX.XXX.109.31" },
+          { "account_name": "Microsoft Azure-Demo", "region": "East US 2", "environment": "production", "endpoint": "XX.XXX.27.252" },
+          { "account_name": "Demo-Prod", "region": "HRC", "environment": "production", "endpoint": "XX.XXX.164.46, XX.XX.241.98:10443 (VPN)" },
+          { "account_name": "Demo-Prod", "region": "KCA", "environment": "production", "endpoint": "XX.XXX.168.46, XX.XX.241.98:10443 (VPN)" }
+        ]
+      },
+      "rds_mysql": {
+        "enabled": true,
+        "request_method": "jira",
+        "jira": { "enabled": true, "request_type": "RDS Access" },
+        "email": { "enabled": true, "to": ["wxdemopaas-dba@cisco.com", "akr1903@cisco.com","lmoravin@cisco.com"], "cc": ["ckukkapa@cisco.com", "punitku@cisco.com"] },
+        "notes": { "Instructions": "Requesting RDS access", "UserManual": "" },
+        "rds_endpoints": [
+          { "account_name": "Demo-Staging", "region": "HRC", "environment": "staging", "endpoint": "XX.XXX.170.138, XX.XXX.170.139" },
+          { "account_name": "imidemo-staging", "region": "us-east-1", "environment": "staging", "endpoint": "demo-stg-mysql8-ue1.xxxxxxxxxxxx.us-east-1.rds.amazonaws.com" },
+          { "account_name": "demo-prod-2", "region": "us-east-1", "environment": "preproduction", "endpoint": "demo-mysql-pp-nv.xxxxxxxxxxxx.us-east-1.rds.amazonaws.com" },
+          { "account_name": "demo-canada", "region": "ca-central-1", "environment": "production", "endpoint": "demo-config-prod-canada.xxxxxxxxxxxx.ca-central-1.rds.amazonaws.com" },
+          { "account_name": "demo-india", "region": "ap-south-1", "environment": "production", "endpoint": "demo-config-prod-india.xxxxxxxxxxxx.ap-south-1.rds.amazonaws.com" },
+          { "account_name": "demo-london", "region": "us-east-1", "environment": "production", "endpoint": "demo-config-prod-london.xxxxxxxxxxxx.eu-west-2.rds.amazonaws.com" },
+          { "account_name": "demo-prod-1", "region": "eu-west-1", "environment": "production", "endpoint": "demo-config-db-ireland-prod.xxxxxxxxxxxx.eu-west-1.rds.amazonaws.com" },
+          { "account_name": "demo-prod-2", "region": "us-west-2", "environment": "production", "endpoint": "demo-config-prod-oregon.xxxxxxxxxxxx.us-west-2.rds.amazonaws.com" },
+          { "account_name": "demopaas-demo-singapore", "region": "ap-southeast-1", "environment": "production", "endpoint": "demo-config-prod-singapore.xxxxxxxxxxxx.ap-southeast-1.rds.amazonaws.com" },
+          { "account_name": "imidemo-sydney", "region": "ap-southeast-2", "environment": "production", "endpoint": "demo-config-prod-sydney.xxxxxxxxxxxx.ap-southeast-2.rds.amazonaws.com" },
+          { "account_name": "Microsoft Azure-Demo", "region": "East US 2", "environment": "production", "endpoint": "demo-prod-mysql-config.mysql.database.azure.com" },
+          { "account_name": "Microsoft Azure-Demo", "region": "East US 2", "environment": "production", "endpoint": "demo-prod-mysql-config.mysql.database.azure.com" },
+          { "account_name": "Demo-Prod", "region": "HRC", "environment": "production", "endpoint": "XX.XXX.164.14, XX.XXX.164.15" },
+          { "account_name": "Demo-Prod", "region": "KCA", "environment": "production", "endpoint": "XX.XXX.168.14, XX.XXX.168.15" }
+        ]
+      },
+      "git": {
+        "enabled": true,
+        "request_method": "email",
+        "jira": { "enabled": false, "request_type": "" },
+        "email": { "enabled": true, "to": ["abcxdemopaas.devops@cisco.com","lmoravin@cisco.com"], "cc": ["ckukkapa@cisco.com", "punitku@cisco.com"] },
+        "notes": { "Instructions": "Requesting Git access", "UserManual": "" },
+        "repos": [
+          { "repo_name": "abcxdemo-prod-preprod-apps", "purpose": "EKS Applications (Prod and PreProduction)", "repo_link": "https://github5.demo.com/abcx-demo/abcxdemo-prod-preprod-apps" },
+          { "repo_name": "abcxdemo-prod-preprod-migration", "EKS Infrastructure": "global", "repo_link": "https://github5.demo.com/abcx-demo/abcxdemo-prod-preprod-migration" },
+          { "repo_name": "imidemo", "purpose": "ECS Applications All Regions (Excludes London, India and Canada)", "repo_link": "https://github5.demo.com/abcx-demo/imidemo" },
+          { "repo_name": "imidemo-bitbucket", "purpose": "ECS Applications All Regions (London, India and Canada)", "repo_link": "https://github5.demo.com/abcx-demo/imidemo-bitbucket" },
+          { "repo_name": "demo-aks-prod", "purpose": "Azure AKS Applications (Excludes Infrastructure)", "repo_link": "https://github5.demo.com/abcx-demo/demo-aks-prod" },
+          { "repo_name": "demopolicy-azure", "purpose": "Azure Contact Policy", "repo_link": "https://github5.demo.com/abcx-contact-policy/demopolicy-azure" },
+          { "repo_name": "demopaas-kpi-infra", "purpose": "Central KPI Insights Module", "repo_link": "https://github5.demo.com/abcx-demopaas-shared-services/demopaas-kpi-infra" },
+          { "repo_name": "liquibase-prod-preprod", "purpose": "Database Automation Jobs (Prod and PreProduction)", "repo_link": "https://github5.demo.com/abcx-demo/liquibase-prod-preprod" },
+          { "repo_name": "liquibase", "purpose": "Database Automation Jobs (Staging)", "repo_link": "https://github5.demo.com/abcx-demo/liquibase" },
+          { "repo_name": "demopaas-Central", "purpose": "Central Monitoring and ALerting Solutions", "repo_link": "https://github5.demo.com/demopaas-Central" }
+        ]
+      },
+      "grafana": {
+        "enabled": true,
+        "request_method": "jira",
+        "jira": { "enabled": true, "request_type": "Grafana Access" },
+        "email": { "enabled": true, "to": ["lmoravin@cisco.com"], "cc": ["ckukkapa@cisco.com", "punitku@cisco.com"] },
+        "notes": { "Instructions": "Jira access", "UserManual": "" },
+        "grafana_endpoints": [
+          { "account_name": "imidemo-staging", "region": "us-east-1", "environment": "staging", "endpoint": "https://grafana.staging.abcxdemo.io" },
+          { "account_name": "demo-prod-1", "region": "eu-west-1", "environment": "production", "endpoint": "https://grafana.eu.abcxdemo.io/" }
+
+        ]
+      },
+      "kibana": {
+        "enabled": true,
+        "request_method": "jira",
+        "jira": { "enabled": true, "request_type": "Kibana Access" },
+        "email": { "enabled": true, "to": ["lmoravin@cisco.com"], "cc": ["ckukkapa@cisco.com", "punitku@cisco.com"] },
+        "notes": { "Instructions": "Kibhana access", "UserManual": "" },
+        "kibana_endpoints": [
+          { "account_name": "Demo-Staging", "region": "HRC", "environment": "staging", "endpoint": "https://kibana.testDemodep.ae/app/kibana" },
+          { "account_name": "imidemo-staging", "region": "us-east-1", "environment": "staging", "endpoint": "https://kibanaui-nv.imidemo.com/app/kibana" },
+          { "account_name": "Microsoft Azure-Demo-Staging", "region": "East US 2", "environment": "staging", "endpoint": "https://kibanaui.imidemo-azure.net/app/kibana" },
+          { "account_name": "demo-prod-2", "region": "us-east-1", "environment": "preproduction", "endpoint": "https://kibanaui-oldnv.imidemo.com/app/kibana" },
+          { "account_name": "demo-canada", "region": "ca-central-1", "environment": "production", "endpoint": "https://kibanaui-canada.imidemo.com/app/kibana" },
+          { "account_name": "demo-india", "region": "ap-south-1", "environment": "production", "endpoint": "https://kibanaui-india.imidemo.com/app/kibana" },
+          { "account_name": "demo-london", "region": "us-east-1", "environment": "production", "endpoint": "https://kibanaui-london.imidemo.com/app/kibana" },
+          { "account_name": "demo-prod-1", "region": "eu-west-1", "environment": "production", "endpoint": "https://kibanaui-ireland.imidemo.com/app/kibana" },
+          { "account_name": "demo-prod-2", "region": "us-west-2", "environment": "production", "endpoint": "https://kibanaui-oregon.imidemo.com/app/kibana" },
+          { "account_name": "demo-prod-1", "region": "eu-west-1", "environment": "production", "endpoint": "https://kibanaui-ireland-inapp.imidemo.com/app/kibana" },
+          { "account_name": "demo-prod-2", "region": "us-west-2", "environment": "production", "endpoint": "https://kibanaui-oregon-inapp.imidemo.com/app/kibana" },
+          { "account_name": "demopaas-demo-singapore", "region": "ap-southeast-1", "environment": "production", "endpoint": "https://kibanaui-sgp.imidemo.com/app/kibana" },
+          { "account_name": "imidemo-sydney", "region": "ap-southeast-2", "environment": "production", "endpoint": "https://kibanaui-sydney.imidemo.com/app/kibana" },
+          { "account_name": "Microsoft Azure-Demo", "region": "East US 2", "environment": "production", "endpoint": "https://kibana.imidemo-azure.net/app/kibana" },
+          { "account_name": "Demo-Prod", "region": "HRC", "environment": "production", "endpoint": "https://kibana.Demodep.ae/app/kibana" },
+          { "account_name": "Demo-Prod", "region": "KCA", "environment": "production", "endpoint": "http://XX.XXX.164.127:5601/app/kibana#/" },
+          { "account_name": "Demo-Prod", "region": "KCA", "environment": "production", "endpoint": "http://XX.XXX.168.110:5601/app/kibana#/" },
+          { "account_name": "IMImonitor", "region": "eu-west-1", "environment": "production", "endpoint": "https://imonitor-kibana.imidemo.net/app/kibana" },
+          { "account_name": "Microsoft Azure-Demo", "region": "East US 2", "environment": "production", "endpoint": "https://azurekibana.imimonitor.io/app/kibana" }
+        ]
+      },
+      "mongodb": {
+        "enabled": true,
+        "request_method": "jira",
+        "jira": { "enabled": true, "request_type": "MongoDB Access" },
+        "email": { "enabled": true, "to": ["lmoravin@cisco.com"], "cc": ["ckukkapa@cisco.com", "punitku@cisco.com"] },
+        "notes": { "Instructions": "Mongodb access", "UserManual": "" },
+        "user_group": "sre-mongo-users",
+        "mongo_endpoints": [
+          { "account_name": "demo-prod-1", "region": "eu-west-1", "environment": "production", "cluster_name": "demo-prod-ireland-euw1", "project": "demo_DEMOPOLICY_PROD_IRELAND", "endpoint": "mongodb+srv://demo-prod-ireland-eu.su51m.mongodb.net" },
+          { "account_name": "demo-prod-1", "region": "eu-west-1", "environment": "production", "cluster_name": "demo-NonMosca-Prod-Ireland", "project": "demo_DEMOPOLICY_PROD_IRELAND", "endpoint": "mongodb+srv://demo-nonmosca-prod-i.su51m.mongodb.net" },
+          { "account_name": "demo-prod-1", "region": "eu-west-1", "environment": "production", "cluster_name": "demo-aedes-prod-ireland", "project": "demo_DEMOPOLICY_PROD_IRELAND", "endpoint": "mongodb+srv://demo-aedes-prod-irel.su51m.mongodb.net" },
+          { "account_name": "demo-london", "region": "us-east-1", "environment": "production", "cluster_name": "demo-NonMoscaProdLondon", "project": "demo_DEMOPOLICY_PROD_LONDON", "endpoint": "mongodb+srv://demo-nonmoscaprodlon.oqqp5.mongodb.net" },
+          { "account_name": "demo-london", "region": "us-east-1", "environment": "production", "cluster_name": "demo-aedes-prod-london", "project": "demo_DEMOPOLICY_PROD_LONDON", "endpoint": "mongodb+srv://demo-aedes-prod-lond.oqqp5.mongodb.net" },
+          { "account_name": "demo-london", "region": "us-east-1", "environment": "production", "cluster_name": "demopolicy-prod-euw2", "project": "demo_DEMOPOLICY_PROD_LONDON", "endpoint": "mongodb+srv://demopolicy-prod-euw2.oqqp5.mongodb.net" },
+          { "account_name": "demo-canada", "region": "ca-central-1", "environment": "production", "cluster_name": "demopolicy-prod-ca1", "project": "demo_DEMOPOLICY_Prod_Canada", "endpoint": "mongodb+srv://demopolicy-prod-ca1.yaksu.mongodb.net" },
+          { "account_name": "demo-canada", "region": "ca-central-1", "environment": "production", "cluster_name": "demo-aedes-prod-canada", "project": "demo_DEMOPOLICY_Prod_Canada", "endpoint": "mongodb+srv://demo-aedes-prod-cana.yaksu.mongodb.net" },
+          { "account_name": "demo-canada", "region": "ca-central-1", "environment": "production", "cluster_name": "NonMosca-Prod-Canada", "project": "demo_DEMOPOLICY_Prod_Canada", "endpoint": "mongodb+srv://nonmosca-prod-canada.yaksu.mongodb.net" },
+          { "account_name": "demo-india", "region": "ap-south-1", "environment": "production", "cluster_name": "demopolicy-prod-aps1", "project": "demo_DEMOPOLICY_Prod_Mumbai", "endpoint": "mongodb+srv://demopolicy-prod-aps1.1pw3q.mongodb.net" },
+          { "account_name": "demo-india", "region": "ap-south-1", "environment": "production", "cluster_name": "demo-NonMoscaProdIndia", "project": "demo_DEMOPOLICY_Prod_Mumbai", "endpoint": "mongodb+srv://demo-nonmoscaprodind.1pw3q.mongodb.net" },
+          { "account_name": "demo-india", "region": "ap-south-1", "environment": "production", "cluster_name": "demo-aedes-prod-india", "project": "demo_DEMOPOLICY_Prod_Mumbai", "endpoint": "mongodb+srv://demo-aedes-prod-indi.1pw3q.mongodb.net" },
+          { "account_name": "imidemo-sydney", "region": "ap-southeast-2", "environment": "production", "cluster_name": "demopolicy-prod-apse2", "project": "demo_DEMOPOLICY_Prod_Sydney", "endpoint": "mongodb+srv://demopolicy-prod-apse.pbwky.mongodb.net" },
+          { "account_name": "imidemo-sydney", "region": "ap-southeast-2", "environment": "production", "cluster_name": "demo-aedes-prod-sydney", "project": "demo_DEMOPOLICY_Prod_Sydney", "endpoint": "mongodb+srv://demo-aedes-prod-sydn.pbwky.mongodb.net" },
+          { "account_name": "imidemo-sydney", "region": "ap-southeast-2", "environment": "production", "cluster_name": "NonMoscaProdSydney", "project": "demo_DEMOPOLICY_Prod_Sydney", "endpoint": "mongodb+srv://nonmoscaprodsydney.pbwky.mongodb.net" },
+          { "account_name": "demo-prod-2", "region": "us-east-1", "environment": "preproduction", "cluster_name": "demo-aedes-preprod-nv", "project": "demo_DEMOPOLICY_Preprod_NV", "endpoint": "mongodb+srv://demo-aedes-preprod-n.g9ndy.mongodb.net" },
+          { "account_name": "demo-prod-2", "region": "us-east-1", "environment": "preproduction", "cluster_name": "demopolicy-preprod-use1", "project": "demo_DEMOPOLICY_Preprod_NV", "endpoint": "mongodb+srv://demopolicy-preprod-u.g9ndy.mongodb.net" },
+          { "account_name": "demo-prod-2", "region": "us-east-1", "environment": "preproduction", "cluster_name": "NonMoscaPreProdNV", "project": "demo_DEMOPOLICY_Preprod_NV", "endpoint": "mongodb+srv://nonmoscapreprodnv.g9ndy.mongodb.net" },
+          { "account_name": "demo-prod-2", "region": "us-west-2", "environment": "production", "cluster_name": "demo-aedes-prod-oregon", "project": "demo_DEMOPOLICY_Prod_Oregon", "endpoint": "mongodb+srv://demo-aedes-prod-oreg.ac0ek.mongodb.net" },
+          { "account_name": "demo-prod-2", "region": "us-west-2", "environment": "production", "cluster_name": "demopolicy-prod-usw2", "project": "demo_DEMOPOLICY_Prod_Oregon", "endpoint": "mongodb+srv://demopolicy-prod-usw2.ac0ek.mongodb.net" },
+          { "account_name": "demo-prod-2", "region": "us-west-2", "environment": "production", "cluster_name": "demo-NonMoscaProdOregon", "project": "demo_DEMOPOLICY_Prod_Oregon", "endpoint": "mongodb+srv://demo-nonmoscaprodore.ac0ek.mongodb.net" },
+          { "account_name": "Microsoft Azure-Demo", "region": "East US 2", "environment": "production", "cluster_name": "demo-aedes-prod-azure", "project": "demo_Prod_Azure_US", "endpoint": "mongodb+srv://demo-aedes-prod-azur.cthcj.mongodb.net" },
+          { "account_name": "Microsoft Azure-Demo", "region": "East US 2", "environment": "production", "cluster_name": "demo-NonMoscaProdAzure", "project": "demo_Prod_Azure_US", "endpoint": "mongodb+srv://demo-nonmoscaprodazu.cthcj.mongodb.net" },
+          { "account_name": "demopaas-demo-singapore", "region": "ap-southeast-1", "environment": "production", "cluster_name": "demo-aedes-prod-singapore", "project": "demo_Prod_Singapore", "endpoint": "mongodb+srv://demo-aedes-prod-sing.t32ig.mongodb.net" },
+          { "account_name": "demopaas-demo-singapore", "region": "ap-southeast-1", "environment": "production", "cluster_name": "demo-NonMoscaProdSingapore", "project": "demo_Prod_Singapore", "endpoint": "mongodb+srv://demo-nonmoscaprodsin.t32ig.mongodb.net" },
+          { "account_name": "demopaas-demo-singapore", "region": "ap-southeast-1", "environment": "production", "cluster_name": "demopolicy-Prod-Singapore", "project": "DEMOPOLICY_Prod_Singapore", "endpoint": "mongodb+srv://demopolicy-prod-sing.ccesx.mongodb.net" },
+          { "account_name": "Microsoft Azure-Demo", "region": "East US 2", "environment": "production", "cluster_name": "Platform-Workflow-ProdAzureUS", "project": "Workflow-Prod-Azure-US", "endpoint": "mongodb+srv://platform-workflow-proda.tolzug.mongodb.net" },
+          { "account_name": "Microsoft Azure-Demo", "region": "East US 2", "environment": "production", "cluster_name": "Voice-Workflow-ProdAzureUS", "project": "Workflow-Prod-Azure-US", "endpoint": "mongodb+srv://voice-workflow-prodazur.tolzug.mongodb.net" },
+          { "account_name": "Microsoft Azure-Demo", "region": "East US 2", "environment": "production", "cluster_name": "Demo-Workflow-ProdAzureUS", "project": "Workflow-Prod-Azure-US", "endpoint": "mongodb+srv://Demo-workflow-prodaz.tolzug.mongodb.net" },
+          { "account_name": "demo-prod-2", "region": "us-east-1", "environment": "preproduction", "cluster_name": "platform-workflow-preprod-nv", "project": "workflow-preprod-nv", "endpoint": "mongodb+srv://platform-workflow-prepr.rjxsh.mongodb.net" },
+          { "account_name": "demo-prod-2", "region": "us-east-1", "environment": "preproduction", "cluster_name": "voice-workflow-preprodNV", "project": "workflow-preprod-nv", "endpoint": "mongodb+srv://voice-workflow-preprodn.rjxsh.mongodb.net" },
+          { "account_name": "demo-canada", "region": "ca-central-1", "environment": "production", "cluster_name": "Voice-Workflow-ProdCanada", "project": "workflow-prod-Canada", "endpoint": "mongodb+srv://voice-workflow-prodcana.l3z4g.mongodb.net" },
+          { "account_name": "demo-canada", "region": "ca-central-1", "environment": "production", "cluster_name": "Platform-Workflow-ProdCanada", "project": "workflow-prod-Canada", "endpoint": "mongodb+srv://platform-workflow-prodc.l3z4g.mongodb.net" },
+          { "account_name": "demo-india", "region": "ap-south-1", "environment": "production", "cluster_name": "Voice-Workflow-ProdIndia", "project": "workflow-prod-India", "endpoint": "mongodb+srv://voice-workflow-prodindi.5qjff.mongodb.net" },
+          { "account_name": "demo-india", "region": "ap-south-1", "environment": "production", "cluster_name": "Platform-Workflow-ProdIndia", "project": "workflow-prod-India", "endpoint": "mongodb+srv://platform-workflow-prodi.5qjff.mongodb.net" },
+          { "account_name": "demopaas-demo-singapore", "region": "ap-southeast-1", "environment": "production", "cluster_name": "Platform-Workflow-ProdSingapore", "project": "workflow-prod-Singapore", "endpoint": "mongodb+srv://platform-workflow-prods.nojp7.mongodb.net" },
+          { "account_name": "imidemo-sydney", "region": "ap-southeast-2", "environment": "production", "cluster_name": "Platform-Workflow-ProdSydney", "project": "workflow-prod-Sydney", "endpoint": "mongodb+srv://platform-workflow-prods.bzb8o.mongodb.net" },
+          { "account_name": "demo-prod-1", "region": "eu-west-1", "environment": "production", "cluster_name": "Voice-Workflow-ProdIreland", "project": "workflow-prod-ireland", "endpoint": "mongodb+srv://voice-workflow-prodirel.sccx1.mongodb.net" },
+          { "account_name": "demo-prod-1", "region": "eu-west-1", "environment": "production", "cluster_name": "Platform-Workflow-ProdIreland", "project": "workflow-prod-ireland", "endpoint": "mongodb+srv://platform-workflow-prodi.sccx1.mongodb.net" },
+          { "account_name": "demo-london", "region": "us-east-1", "environment": "production", "cluster_name": "Platform-Workflow-ProdLondon", "project": "workflow-prod-london", "endpoint": "mongodb+srv://platform-workflow-prodl.l3enh.mongodb.net" },
+          { "account_name": "demo-london", "region": "us-east-1", "environment": "production", "cluster_name": "Voice-Workflow-ProdLondon", "project": "workflow-prod-london", "endpoint": "mongodb+srv://voice-workflow-prodlond.l3enh.mongodb.net" },
+          { "account_name": "demo-prod-2", "region": "us-west-2", "environment": "production", "cluster_name": "Platform-WorkflowProdOregon", "project": "workflow-prod-oregon", "endpoint": "mongodb+srv://platform-workflowprodor.pmaea.mongodb.net" },
+          { "account_name": "demo-prod-2", "region": "us-west-2", "environment": "production", "cluster_name": "demotegy-WorkflowProdOregon", "project": "workflow-prod-oregon", "endpoint": "mongodb+srv://demotegy-workflowprodore.pmaea.mongodb.net" },
+          { "account_name": "demo-prod-2", "region": "us-west-2", "environment": "production", "cluster_name": "Voice-WorkflowProdOregon", "project": "workflow-prod-oregon", "endpoint": "mongodb+srv://voice-workflowprodorego.pmaea.mongodb.net" }
+        ]
+      },
+      "jenkins": {
+        "enabled": true,
+        "request_method": "both",
+        "jira": { "enabled": true, "request_type": "Jenkins Access" },
+        "email": { "enabled": true, "to": ["lmoravin@cisco.com"], "cc": ["ckukkapa@cisco.com", "punitku@cisco.com"] },
+        "notes": { "Instructions": "", "UserManual": "" },
+        "jenkins_pipelines": [
+          { "name": "ci-jenkins-imagemigrator", "environment": "production", "endpoint": "https://democi-private-blr.demo.com/jenkins/demopaas-cd-jenkins/abcx-demo-image_migrator" },
+          { "name": "ci-jenkins-preprod", "environment": "preproduction", "endpoint": "https://democi-private-blr.demo.com/jenkins/demopaas-cd-jenkins/abcx-demo-Preprod" },
+          { "name": "ci-jenkins-prod", "environment": "production", "endpoint": "https://democi-private-blr.demo.com/jenkins/demopaas-cd-jenkins/abcx-demo-Prod" },
+          { "name": "ci-jenkins-preprod-ecs", "environment": "preproduction", "endpoint": "https://democi-private-blr.demo.com/jenkins/demopaas-cd-jenkins/abcx-demo-Preprod-ECS" },
+          { "name": "ci-jenkins-prod-ecs", "environment": "production", "endpoint": "https://democi-private-blr.demo.com/jenkins/demopaas-cd-jenkins/abcx-demo-Prod-ECS" },
+          { "name": "ci-jenkins-azureprod", "environment": "production", "endpoint": "https://democi-private-blr.demo.com/jenkins/demopaas-cd-jenkins/abcx-demo-Azure-Prod" },
+          { "name": "ci-jenkins-cp-azureprod", "environment": "production", "endpoint": "https://democi-private-blr.demo.com/jenkins/demopaas-cd-jenkins/abcx-demopolicy-Azure-Prod" },
+          { "name": "ci-jenkins-sharedservices", "environment": "production", "endpoint": "https://democi-private-blr.demo.com/jenkins/demopaas-cd-jenkins/abcx-demopaas-sharedservices-prod" }
+        ]
+      },
+      "kafkaui": {
+        "enabled": true,
+        "request_method": "email",
+        "jira": { "enabled": false, "request_type": "" },
+        "email": { "enabled": true, "to": ["lmoravin@cisco.com"], "cc": ["ckukkapa@cisco.com", "punitku@cisco.com"] },
+        "notes": { "Instructions": "", "UserManual": "" },
+        "kafkaui_endpoints": [
+          { "account_name": "imidemo-staging", "region": "us-east-1", "environment": "staging", "endpoint": "https://kafkaqui.imidemo.co/" },
+          { "account_name": "Microsoft Azure-Demo-Staging", "region": "East US 2", "environment": "staging", "endpoint": "http://kafkaui.imidemo-azure.net/auth" },
+          { "account_name": "demo-prod-2", "region": "us-east-1", "environment": "preproduction", "endpoint": "https://kafkaquistg.preprod.abcxdemo.io" },
+          { "account_name": "demo-canada", "region": "ca-central-1", "environment": "production", "endpoint": "https://kafkaqui.imidemo.ca/" },
+          { "account_name": "demo-india", "region": "ap-south-1", "environment": "production", "endpoint": "https://kafkaqui.imidemo.in/" },
+          { "account_name": "demo-london", "region": "us-east-1", "environment": "production", "endpoint": "https://kafkaqui.imidemo.eu/" },
+          { "account_name": "demo-prod-1", "region": "eu-west-1", "environment": "production", "endpoint": "https://kafkaqui.imidemo.io/" },
+          { "account_name": "demo-prod-1", "region": "eu-west-1", "environment": "production", "endpoint": "https://centraladmin.imidemo.io/" },
+          { "account_name": "demo-prod-2", "region": "us-west-2", "environment": "production", "endpoint": "https://kafkaqui-us.imidemo.io/" },
+          { "account_name": "demopaas-demo-singapore", "region": "ap-southeast-1", "environment": "production", "endpoint": "https://kafkaqui.sg.abcxdemo.io/" },
+          { "account_name": "imidemo-sydney", "region": "ap-southeast-2", "environment": "production", "endpoint": "https://kafkaqui.imidemo.com.au/" },
+          { "account_name": "Microsoft Azure-Demo", "region": "East US 2", "environment": "production", "endpoint": "https://kafkaui.imidemo.us/" }
+        ]
+      },
+      "adminconsole": {
+        "enabled": true,
+        "request_method": "both",
+        "jira": { "enabled": true, "request_type": "Admin UI Console Access" },
+        "email": { "enabled": true, "to": ["lmoravin@cisco.com"], "cc": ["ckukkapa@cisco.com", "punitku@cisco.com"] },
+        "notes": { "Instructions": "", "UserManual": "" },
+        "user_group": "sre-admin-group",
+        "adminui_endpoints": [
+          { "account_name": "Demo-Staging", "region": "HRC", "environment": "staging", "endpoint": "https://adminconsole.testDemodep.ae/" },
+          { "account_name": "imidemo-staging", "region": "us-east-1", "environment": "staging", "endpoint": "https://adminconsole-revamp.staging.abcxdemo.io/#/auth/login" },
+          { "account_name": "Microsoft Azure-Demo-Staging", "region": "East US 2", "environment": "staging", "endpoint": "Chaitanya Marella • https://adminconsole-revamp.imidemo-azure.net/" },
+          { "account_name": "demo-prod-2", "region": "us-east-1", "environment": "preproduction", "endpoint": "https://adminconsole-revamp.imidemo.net/#/auth/login" },
+          { "account_name": "demo-canada", "region": "ca-central-1", "environment": "production", "endpoint": "https://adminconsole-revamp.imidemo.ca/#/auth/login" },
+          { "account_name": "demo-india", "region": "ap-south-1", "environment": "production", "endpoint": "https://adminconsole-revamp.imidemo.in/#/auth/login" },
+          { "account_name": "demo-london", "region": "us-east-1", "environment": "production", "endpoint": "https://adminconsole-revamp.imidemo.eu/#/auth/login" },
+          { "account_name": "demo-prod-1", "region": "eu-west-1", "environment": "production", "endpoint": "https://adminconsole-revamp.imidemo.io/#/auth/login" },
+          { "account_name": "demo-prod-1", "region": "eu-west-1", "environment": "production", "endpoint": "https://centraladmin.imidemo.io/" },
+          { "account_name": "demo-prod-2", "region": "us-west-2", "environment": "production", "endpoint": "https://adminconsole-us-revamp.imidemo.io/#/auth/login" },
+          { "account_name": "demopaas-demo-singapore", "region": "ap-southeast-1", "environment": "production", "endpoint": "https://adminconsole-revamp.sg.abcxdemo.io/#/auth/login" },
+          { "account_name": "imidemo-sydney", "region": "ap-southeast-2", "environment": "production", "endpoint": "https://adminconsole-revamp.imidemo.com.au/#/auth/login" },
+          { "account_name": "Microsoft Azure-Demo", "region": "East US 2", "environment": "production", "endpoint": "https://adminconsole-revamp.imidemo.us/" },
+          { "account_name": "Demo-Prod", "region": "HRC", "environment": "production", "endpoint": "https://adminconsole.Demodep.ae/" }
+        ]
+      }
+    }
+  }
+}
